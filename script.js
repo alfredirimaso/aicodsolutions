@@ -190,6 +190,26 @@ const counterObserver = new IntersectionObserver((entries) => {
 
 document.querySelectorAll('.counter').forEach(counter => counterObserver.observe(counter));
 
+// --- Applications ---
+function showGeneralApplication(trigger) {
+    const scope = trigger?.closest('body') || document;
+    const panel = scope.querySelector('#general-application-form');
+    if (!panel) return false;
+    panel.hidden = false;
+    panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    return true;
+}
+
+document.querySelectorAll('[data-application="general"]').forEach(button => {
+    button.addEventListener('click', () => {
+        showGeneralApplication(button);
+    });
+});
+
+if (window.location.hash === '#apply') {
+    showGeneralApplication(document.body);
+}
+
 // --- Back to top ---
 const backToTopBtn = document.createElement('button');
 backToTopBtn.innerHTML = '<i class="fas fa-arrow-up"></i>';

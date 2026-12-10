@@ -2992,11 +2992,19 @@ body[class*="about"] .page-header .container {
     padding: 20px;
 }
 
-.stat-number {
+.project-stats .stat-number-wrap {
+    margin-bottom: 10px;
+}
+
+.project-stats .stat-number {
     font-size: 3rem;
     font-weight: 700;
-    margin-bottom: 10px;
-    display: block;
+    margin-bottom: 0;
+    color: var(--white);
+}
+
+.project-stats .stat-plus {
+    color: var(--white);
 }
 
 .stat-label {
@@ -3440,6 +3448,42 @@ html {
     padding: 20px 30px;
     border-top: 1px solid var(--border-color);
     text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.applications-section {
+    padding: 80px 0;
+    background: var(--white);
+}
+
+.application-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+}
+
+.application-form-embed {
+    margin: 36px auto 0;
+    max-width: 640px;
+    background: var(--white);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.application-form-embed iframe {
+    display: block;
+    width: 100%;
+    max-width: 640px;
+    border: 0;
+}
+
+.portfolio-content .btn {
+    margin-top: 8px;
 }
 
 /* Responsive Design for Services */

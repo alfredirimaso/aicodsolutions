@@ -186,6 +186,7 @@
                             <span class="tag">JavaScript</span>
                             <span class="tag">Web Development</span>
                         </div>
+                        <button type="button" class="btn btn-primary" data-application="general">Apply</button>
                     </div>
                 </div>
 
@@ -207,6 +208,7 @@
                             <span class="tag">Internet</span>
                             <span class="tag">Basic Computing</span>
                         </div>
+                        <button type="button" class="btn btn-primary" data-application="general">Apply</button>
                     </div>
                 </div>
 
@@ -261,20 +263,32 @@
         <div class="container">
             <div class="stats-grid">
                 <div class="stat-item">
-                    <div class="stat-number" data-target="50">0</div>
-                    <div class="stat-label">Projects Completed</div>
+                    <div class="stat-number-wrap">
+                        <span class="stat-number counter" data-target="50">0</span>
+                        <span class="stat-plus">+</span>
+                    </div>
+                    <div class="stat-label">Successful Projects Delivered</div>
                 </div>
                 <div class="stat-item">
-                    <div class="stat-number" data-target="25">0</div>
+                    <div class="stat-number-wrap">
+                        <span class="stat-number counter" data-target="40">0</span>
+                        <span class="stat-plus">+</span>
+                    </div>
                     <div class="stat-label">Happy Clients</div>
                 </div>
                 <div class="stat-item">
-                    <div class="stat-number" data-target="3">0</div>
-                    <div class="stat-label">Years Experience</div>
+                    <div class="stat-number-wrap">
+                        <span class="stat-number counter" data-target="5">0</span>
+                        <span class="stat-plus">+</span>
+                    </div>
+                    <div class="stat-label">Years in Business</div>
                 </div>
                 <div class="stat-item">
-                    <div class="stat-number" data-target="95">0</div>
-                    <div class="stat-label">Success Rate (%)</div>
+                    <div class="stat-number-wrap">
+                        <span class="stat-number counter" data-target="100">0</span>
+                        <span class="stat-plus">+</span>
+                    </div>
+                    <div class="stat-label">People We've Helped</div>
                 </div>
             </div>
         </div>
@@ -324,6 +338,23 @@
                         </div>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Applications -->
+    <section class="applications-section" id="apply">
+        <div class="container">
+            <div class="section-header">
+                <h2>Applications</h2>
+                <p>Apply for industrial training, or for any other program</p>
+            </div>
+            <div class="application-actions">
+                <a href="https://forms.gle/zFw8vbYd5aWuzRgb9" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Apply for Industrial Training</a>
+                <button type="button" class="btn btn-outline" data-application="general">Apply for Other Programs</button>
+            </div>
+            <div class="application-form-embed" id="general-application-form" hidden>
+                <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfaxuLTROibOFYUdBTmBwytKF83lj4iH1XqSjZbzckkMesm1A/viewform?embedded=true" width="640" height="1006" frameborder="0" marginheight="0" marginwidth="0" title="Program application form">Loading…</iframe>
             </div>
         </div>
     </section>
