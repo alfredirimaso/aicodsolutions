@@ -40,7 +40,7 @@ if (hamburger) {
 
 navOverlay?.addEventListener('click', closeMobileMenu);
 
-document.querySelectorAll('.nav-link, .btn-nav-cta').forEach(link => {
+document.querySelectorAll('.nav-link, .btn-nav-cta, .btn-nav-apply').forEach(link => {
     link.addEventListener('click', closeMobileMenu);
 });
 
@@ -49,7 +49,7 @@ document.addEventListener('keydown', (e) => {
 });
 
 window.addEventListener('resize', () => {
-    if (window.innerWidth > 768) closeMobileMenu();
+    if (window.innerWidth > 1024) closeMobileMenu();
 }, { passive: true });
 
 // --- Scroll reveal ---
