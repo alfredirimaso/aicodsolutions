@@ -1249,8 +1249,8 @@ h1, h2, h3, h4, h5, h6 {
         gap: 10px;
     }
 
-    .btn-nav-apply,
-    .btn-nav-cta {
+    .nav-cta-item .btn-nav-apply,
+    .nav-cta-item .btn-nav-cta {
         display: flex;
         text-align: center;
         width: 100%;
